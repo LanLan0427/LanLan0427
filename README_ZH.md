@@ -146,7 +146,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-LanLan0427-181717?style=for-the-badge&logo=github)](https://github.com/LanLan0427)
 [![Website](https://img.shields.io/badge/Website-jhihkaichen.dev-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jhihkaichen.dev)
-[![Discord](https://img.shields.io/badge/Discord-LanLan0427-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/LanLan0427)
+[![Discord](https://img.shields.io/badge/Discord-LanLan0427-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/588996576597245953)
 
 📧 twlanlan0427@gmail.com
 
