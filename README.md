@@ -34,7 +34,7 @@ Motto: I code, therefore I am 🚀
 - 🔭 Currently working on **AI Bots & Full-Stack Web Apps**
 - 🌱 Learning **Python, React, AI/LLM Integration** every day
 - 💬 Ask me about **Discord Bots, Line Bots, AI Applications**
-- 🌐 Personal Website: **[twlanlan.me](https://twlanlan.me)**
+- 🌐 Personal Website: **[jhihkaichen.dev](https://jhihkaichen.dev)**
 - ⚡ Fun fact: **I love turning ideas into reality with code!**
 
 ---
@@ -64,7 +64,7 @@ Motto: I code, therefore I am 🚀
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/LanLan0427/MyWeatherBot">
+      <a href="https://github.com/LanLan0427/TaiwanWeatherBot">
         <b>🌤️ MyWeatherBot</b><br/>
         <sub>A Discord/Line weather & NASA astronomy bot with Gemini AI humorous commentary</sub>
       </a>
@@ -145,7 +145,7 @@ Motto: I code, therefore I am 🚀
 ### 🤝 Get in Touch!
 
 [![GitHub](https://img.shields.io/badge/GitHub-LanLan0427-181717?style=for-the-badge&logo=github)](https://github.com/LanLan0427)
-[![Website](https://img.shields.io/badge/Website-twlanlan.me-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://twlanlan.me)
+[![Website](https://img.shields.io/badge/Website-jhihkaichen.dev-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jhihkaichen.dev)
 [![Discord](https://img.shields.io/badge/Discord-LanLan0427-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/LanLan0427)
 
 📧 twlanlan0427@gmail.com

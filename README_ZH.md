@@ -34,7 +34,7 @@
 - 🔭 我目前正在開發 **AI Bot 與全端 Web 應用**
 - 🌱 我每天都在學習 **Python、React、AI/LLM 整合**
 - 💬 歡迎問我任何 **Discord Bot、Line Bot、AI 應用的問題**
-- 🌐 個人網站：**[twlanlan.me](https://twlanlan.me)**
+- 🌐 個人網站：**[jhihkaichen.dev](https://jhihkaichen.dev)**
 - ⚡ 小趣事：**我熱愛用程式碼將想法變成現實！**
 
 ---
@@ -64,7 +64,7 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/LanLan0427/MyWeatherBot">
+      <a href="https://github.com/LanLan0427/TaiwanWeatherBot">
         <b>🌤️ MyWeatherBot</b><br/>
         <sub>Discord/Line 氣象 & NASA 天文機器人，整合 Gemini AI 生成幽默解說</sub>
       </a>
@@ -86,14 +86,14 @@
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/LanLan0427/Tw_Stock_Degen">
-        <b>📈 Tw Stock Degen</b><br/>
-        <sub>台股 AI 分析 Line Bot，用 FastAPI 建構，支援即時股票解析與 AI 點評</sub>
+      <a href="https://github.com/LanLan0427/Sui-Taiwan-Lottery">
+        <b>🎰 Sui Taiwan Lottery</b><br/>
+        <sub>Sui 鏈上的去中心化台灣彩券專案，使用 Move 智慧合約</sub>
       </a>
       <br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-      <img src="https://img.shields.io/badge/Line_Bot-00C300?style=flat-square&logo=line&logoColor=white" />
+      <img src="https://img.shields.io/badge/Move-4A4A4A?style=flat-square" />
+      <img src="https://img.shields.io/badge/Sui-6FBCF0?style=flat-square&logo=sui&logoColor=white" />
+      <img src="https://img.shields.io/badge/Smart_Contract-2E8B57?style=flat-square" />
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/LanLan0427/Auto-TLDR-Newsletter-Bot">
@@ -145,7 +145,7 @@
 ### 🤝 聯繫我！
 
 [![GitHub](https://img.shields.io/badge/GitHub-LanLan0427-181717?style=for-the-badge&logo=github)](https://github.com/LanLan0427)
-[![Website](https://img.shields.io/badge/Website-twlanlan.me-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://twlanlan.me)
+[![Website](https://img.shields.io/badge/Website-jhihkaichen.dev-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jhihkaichen.dev)
 [![Discord](https://img.shields.io/badge/Discord-LanLan0427-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/LanLan0427)
 
 📧 twlanlan0427@gmail.com
